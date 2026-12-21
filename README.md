@@ -1,16 +1,16 @@
-## Hi there 👋
+# 黄 · watermelonhw
 
-<!--
-**watermelonhw/watermelonhw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+工业运动控制 / MFC C++ 上位机开发者。苏州。
 
-Here are some ideas to get you started:
+## 在做什么
+- Windows 桌面端 C++：MFC、Win32、设备上位机
+- 工业运动控制：晶圆台、精密平台、加速度与机械设计
+- 习惯把工艺写成轮询状态机，重分层和错误码规范
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 写代码的规矩
+- 中文注释，宁多勿少
+- 交付要 bat + sln 双份
+- 全局对象用 extern，不用单例
+
+## 联系
+GitHub Issues
