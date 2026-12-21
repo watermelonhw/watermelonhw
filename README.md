@@ -12,5 +12,7 @@
 - 交付要 bat + sln 双份
 - 全局对象用 extern，不用单例
 
+完整规范（MFC 架构 / 状态机 / SOP 格式 / 环境踩坑）见 [dev-conventions](https://github.com/watermelonhw/dev-conventions)。
+
 ## 联系
 GitHub Issues
