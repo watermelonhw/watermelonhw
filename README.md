@@ -14,7 +14,7 @@
 
 完整规范（MFC 架构 / 状态机 / SOP 格式 / 环境踩坑）见 [dev-conventions](https://github.com/watermelonhw/dev-conventions)。
 
-## 九、个人档案（我是谁）
+## 个人档案（我是谁）
 
 给 AI 读的个人档案（现状 / 方向 / 规则 / 时间线），和开发规矩分开看：
 
