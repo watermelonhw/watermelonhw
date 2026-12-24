@@ -14,5 +14,17 @@
 
 完整规范（MFC 架构 / 状态机 / SOP 格式 / 环境踩坑）见 [dev-conventions](https://github.com/watermelonhw/dev-conventions)。
 
+## 九、个人档案（我是谁）
+
+给 AI 读的个人档案（现状 / 方向 / 规则 / 时间线），和开发规矩分开看：
+
+- [00-README.md](00-README.md)：入口，怎么用这几份文件
+- [01-现状.md](01-现状.md)：事实与处境
+- [02-方向.md](02-方向.md)：长期方向
+- [03-规则.md](03-规则.md)：硬规则、怎么跟我说话
+- [04-时间线.md](04-时间线.md)：改变轨迹与年度台账
+
+新会话开场先读 `00-README.md`、`01-现状.md`、`03-规则.md`。
+
 ## 联系
 GitHub Issues
